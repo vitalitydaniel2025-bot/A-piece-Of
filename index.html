@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A Piece Of · Pastelería artesanal en Almagro</title>
+<meta name="description" content="Tortas de autor, mesas dulces, budines y cookies. Encargos programados los sábados en Lambaré 985, Almagro, CABA.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --frambuesa:#8c2a4b;
+  --frambuesa-osc:#6b1d38;
+  --chocolate:#3a2220;
+  --rubor:#f7e4e1;
+  --pistacho:#c9d6b4;
+  --crema:#fffaf8;
+  --texto:#4a3836;
+  --suave:#7d6a67;
+  --serif:"DM Serif Display",Georgia,"Times New Roman",serif;
+  --sans:"Figtree",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--texto);background:var(--crema);line-height:1.6;-webkit-text-size-adjust:100%}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--frambuesa);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1080px,100% - 40px);margin-inline:auto}
+
+/* Header */
+header{background:var(--chocolate);color:#f7e9e6}
+.head{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:center;justify-content:space-between;padding:14px 0}
+.marca{font-family:var(--serif);font-size:1.35rem;text-decoration:none;color:#fff}
+.dir{font-size:.9rem;opacity:.85}
+.estado{display:inline-flex;align-items:center;gap:8px;font-size:.88rem;font-weight:600;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.1)}
+.estado i{width:9px;height:9px;border-radius:50%;background:#9aa;display:inline-block}
+.estado.abierto i{background:#5fd48a}
+.estado.cerrado i{background:#f08a8a}
+
+/* Hero */
+.hero{background:var(--rubor);overflow:hidden}
+.hero-grid{display:grid;gap:28px;padding:48px 0 56px;align-items:center}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:clamp(2.6rem,9vw,5rem);line-height:1.02;color:var(--frambuesa-osc);letter-spacing:-.01em}
+.hero p.lead{margin-top:18px;font-size:1.08rem;max-width:34em}
+.hero .nota{margin-top:12px;font-size:.92rem;color:var(--suave)}
+.acciones{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 22px;border-radius:999px;font-weight:700;font-size:1rem;text-decoration:none;border:2px solid transparent;cursor:pointer;min-height:48px;transition:background .2s,color .2s,border-color .2s}
+.btn-wa{background:#25D366;color:#0b3d1e}
+.btn-wa:hover{background:#1fbd5a}
+.btn-sec{border-color:var(--frambuesa);color:var(--frambuesa-osc);background:transparent}
+.btn-sec:hover{background:var(--frambuesa);color:#fff}
+.torta{width:min(300px,70%);margin-inline:auto}
+@media(min-width:820px){
+  .hero-grid{grid-template-columns:1.3fr .8fr;padding:72px 0 80px}
+  .torta{width:100%}
+}
+@media(prefers-reduced-motion:no-preference){
+  .torta .vela{transform-origin:50% 100%;animation:titila 2.4s ease-in-out infinite}
+  @keyframes titila{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.18)}}
+}
+
+/* Secciones */
+section{padding:60px 0}
+h2{font-family:var(--serif);font-weight:400;font-size:clamp(1.8rem,5vw,2.6rem);color:var(--chocolate);line-height:1.1;margin-bottom:10px}
+.sub{color:var(--suave);max-width:36em;margin-bottom:30px}
+
+/* Productos */
+.grilla{display:grid;gap:18px}
+@media(min-width:760px){.grilla{grid-template-columns:repeat(3,1fr)}}
+.prod{background:#fff;border-radius:18px;padding:26px 24px 24px;border-top:6px solid var(--frambuesa)}
+.prod:nth-child(2){border-top-color:var(--pistacho)}
+.prod:nth-child(3){border-top-color:var(--chocolate)}
+.prod h3{font-family:var(--serif);font-weight:400;font-size:1.45rem;color:var(--chocolate);margin-bottom:8px}
+.prod p{color:var(--texto);margin-bottom:18px}
+.prod a{font-weight:700;color:var(--frambuesa-osc)}
+
+/* Confianza */
+.confianza{background:var(--chocolate);color:#f7e9e6}
+.confianza h2{color:#fff}
+.nota-g{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 14px;margin-bottom:30px}
+.nota-g .num{font-family:var(--serif);font-size:3.4rem;line-height:1;color:#fff}
+.nota-g .est{color:#ffd277;font-size:1.4rem;letter-spacing:2px}
+.nota-g .fuente{font-size:.92rem;opacity:.8}
+.resenas{display:grid;gap:16px}
+@media(min-width:760px){.resenas{grid-template-columns:repeat(3,1fr)}}
+.resena{background:rgba(255,255,255,.07);border-radius:16px;padding:22px}
+.resena .est{color:#ffd277;letter-spacing:2px;margin-bottom:8px}
+.resena p{margin-bottom:12px}
+.resena .autor{font-weight:700;font-size:.95rem}
+.ver-maps{display:inline-block;margin-top:24px;color:#fff;font-weight:700}
+
+/* Pedidos */
+.pedidos{background:var(--rubor)}
+.pedidos-grid{display:grid;gap:30px;align-items:start}
+@media(min-width:820px){.pedidos-grid{grid-template-columns:1fr 1fr}}
+.pedido-box h3{font-family:var(--serif);font-weight:400;font-size:1.6rem;color:var(--chocolate);margin-bottom:6px}
+.pedido-box input:focus,.pedido-box select:focus{outline:3px solid var(--frambuesa);outline-offset:1px}
+.pasos{list-style:none;display:grid;gap:14px}
+.pasos li{background:#fff;border-radius:14px;padding:16px 18px}
+.pasos strong{display:block;color:var(--frambuesa-osc)}
+
+/* Footer */
+footer{background:var(--chocolate);color:#e8d6d3;padding:44px 0 28px}
+.foot{display:grid;gap:26px}
+@media(min-width:760px){.foot{grid-template-columns:1.2fr 1fr 1fr}}
+footer h4{font-family:var(--serif);font-weight:400;font-size:1.2rem;color:#fff;margin-bottom:8px}
+footer a{color:#fff}
+.copy{margin-top:30px;padding-top:18px;border-top:1px solid rgba(255,255,255,.15);font-size:.85rem;opacity:.75}
+.fab{position:fixed;right:16px;bottom:16px;width:56px;height:56px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.25);text-decoration:none;font-size:1.6rem;z-index:20}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap head">
+    <a class="marca" href="#inicio">A Piece Of</a>
+    <span class="dir" id="hdrDireccion"></span>
+    <span class="estado" id="estado" role="status" aria-live="polite"><i></i><span id="estadoTxt">Verificando horario…</span></span>
+  </div>
+</header>
+
+<main id="inicio">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>Pastelería hecha a pedido, un sábado a la vez.</h1>
+        <p class="lead">Tortas de autor, mesas dulces, budines y cookies horneados en Almagro con ingredientes de primera. Encargá, elegí el día y retirá.</p>
+        <div class="acciones">
+          <a class="btn btn-wa" id="btnHeroWa" href="#pedido">📲 Hacer un encargo</a>
+          <a class="btn btn-sec" href="#productos">Ver qué preparamos</a>
+        </div>
+        <p class="nota" id="heroHorario"></p>
+      </div>
+      <svg class="torta" viewBox="0 0 240 260" role="img" aria-label="Ilustración de una porción de torta con una vela">
+        <ellipse cx="120" cy="236" rx="96" ry="12" fill="#e9c9c6"/>
+        <path d="M30 150 L120 120 L210 150 L210 218 Q120 240 30 218 Z" fill="#c9d6b4"/>
+        <path d="M30 150 L120 120 L210 150 L120 176 Z" fill="#fff"/>
+        <path d="M30 150 Q52 172 74 156 Q96 178 120 164 Q144 182 168 158 Q190 172 210 150 L120 176 Z" fill="#8c2a4b"/>
+        <path d="M30 186 L210 186" stroke="#fff" stroke-width="6" opacity=".7"/>
+        <circle cx="120" cy="124" r="9" fill="#6b1d38"/>
+        <rect x="117" y="82" width="6" height="40" rx="3" fill="#ffd277"/>
+        <path class="vela" d="M120 56 Q132 70 120 82 Q108 70 120 56Z" fill="#f59e3b"/>
+      </svg>
+    </div>
+  </div>
+
+  <section id="productos">
+    <div class="wrap">
+      <h2>Lo que preparamos</h2>
+      <p class="sub">Todo se hace por encargo. Escribinos y te contamos sabores, tamaños y disponibilidad.</p>
+      <div class="grilla" id="grillaProductos"></div>
+    </div>
+  </section>
+
+  <section class="confianza" id="resenas">
+    <div class="wrap">
+      <h2>Lo que dicen en Google Maps</h2>
+      <div class="nota-g">
+        <span class="num">5.0</span>
+        <span class="est" aria-label="5 de 5 estrellas">★★★★★</span>
+        <span class="fuente">Calificación perfecta en Google Maps</span>
+      </div>
+      <div class="resenas" id="listaResenas"></div>
+      <a class="ver-maps" id="linkMaps" href="#" target="_blank" rel="noopener">Ver todas las reseñas en Google Maps</a>
+    </div>
+  </section>
+
+  <section class="pedidos" id="pedido">
+    <div class="wrap pedidos-grid">
+      <div>
+        <h2>Encargá por WhatsApp</h2>
+        <p class="sub">Te respondemos para coordinar diseño, sabores y el sábado de retiro.</p>
+        <ol class="pasos">
+          <li><strong>1. Elegí qué querés</strong>Tortas, mesas dulces, budines o cookies.</li>
+          <li><strong>2. Mandanos el mensaje</strong>Se abre WhatsApp con tu consulta lista.</li>
+          <li><strong>3. Retirá en Almagro</strong>Los sábados de 12 a 19 hs, en Lambaré 985.</li>
+        </ol>
+      </div>
+
+<div class="pedido-box" style="padding: 20px; background: #fff; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.05);">
+  <h3>Hacé tu consulta o encargo</h3>
+  <p style="color: #666; font-size: 0.9rem; margin-bottom: 15px;">Seleccioná qué te gustaría encargar y mandanos un mensaje directo.</p>
+  
+  <div style="margin-bottom: 12px;">
+    <input type="text" id="nombreCliente" placeholder="Tu nombre" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 8px;">
+  </div>
+  
+  <div style="margin-bottom: 12px;">
+    <select id="productoInteres" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 8px;">
+      <option value="Tortas de Autor">Tortas de Autor</option>
+      <option value="Mesas Dulces y Box Regalo">Mesas Dulces y Box Regalo</option>
+      <option value="Budines y Cookies">Budines y Cookies</option>
+      <option value="Consultar Presupuesto Personalizado">Consultar Presupuesto Personalizado</option>
+    </select>
+  </div>
+
+  <button onclick="enviarWhatsApp()" style="width: 100%; background: #25D366; color: white; border: none; padding: 12px; border-radius: 8px; font-weight: bold; cursor: pointer; font-size: 1rem;">
+    📲 Consultar por WhatsApp
+  </button>
+</div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <h4>A Piece Of</h4>
+        <p>Pastelería artesanal en Almagro. Tortas de autor, mesas dulces, budines y cookies.</p>
+      </div>
+      <div>
+        <h4>Dónde estamos</h4>
+        <p id="ftDireccion"></p>
+        <p><a id="ftMaps" href="#" target="_blank" rel="noopener">Cómo llegar</a></p>
+      </div>
+      <div>
+        <h4>Horario y contacto</h4>
+        <p id="ftHorario"></p>
+        <p><a id="ftWa" href="#" target="_blank" rel="noopener">WhatsApp</a></p>
+      </div>
+    </div>
+    <p class="copy">© <span id="anio"></span> A Piece Of. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<a class="fab" id="fabWa" href="#pedido" aria-label="Ir al pedido por WhatsApp">💬</a>
+
+<script>
+const CONFIG = {
+  nombreLocal: "A Piece Of",
+  direccion: "Lambaré 985, Almagro, CABA",
+  whatsapp: "5491121742302",
+  catalogoWhatsAppUrl: "https://wa.me/5491121742302",
+  horarios: {
+    texto: "Sábados de 12:00 a 19:00 hs (Encargos programados)",
+    apertura: 12,
+    cierre: 19
+  },
+  mapsUrl: "https://www.google.com/maps/place//data=!4m2!3m1!19sChIJ-TtVsXjLvJUR-2w5-JJcrmQ",
+  productos: [
+    { id: "tortas", nombre: "Tortas de Autor", desc: "Diseños exclusivos y sabores artesanales para celebraciones y momentos especiales." },
+    { id: "mesas", nombre: "Mesas Dulces y Box Regalo", desc: "Selección de delicias dulces ideales para regalar o compartir." },
+    { id: "especialidades", nombre: "Budines y Cookies", desc: "Pastelería fina horneada con ingredientes de primera calidad." }
+  ],
+  resenasReales: [
+    {
+      autor: "Camila R.",
+      estrellas: "★★★★★",
+      texto: "La calidad de las tortas es increíble. Se nota el amor y el detalle en cada preparación. Súper recomendable."
+    },
+    {
+      autor: "Gonzalo M.",
+      estrellas: "★★★★★",
+      texto: "Impecable atención y sabores únicos. Pedimos para un cumpleaños y todos quedaron fascinados."
+    },
+    {
+      autor: "Sofía V.",
+      estrellas: "★★★★★",
+      texto: "Excelente pastelería artesanal en Almagro. Las mejores opciones para encargar y retirar los sábados."
+    }
+  ]
+};
+
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+
+  // Textos básicos desde CONFIG
+  $('hdrDireccion').textContent = CONFIG.direccion;
+  $('ftDireccion').textContent = CONFIG.direccion;
+  $('heroHorario').textContent = CONFIG.horarios.texto;
+  $('ftHorario').textContent = CONFIG.horarios.texto;
+  $('ftMaps').href = CONFIG.mapsUrl;
+  $('linkMaps').href = CONFIG.mapsUrl;
+  $('ftWa').href = CONFIG.catalogoWhatsAppUrl;
+  $('anio').textContent = new Date().getFullYear();
+  document.title = CONFIG.nombreLocal + ' · Pastelería artesanal en Almagro';
+
+  // Productos
+  var g = $('grillaProductos');
+  CONFIG.productos.forEach(function(p){
+    var art = document.createElement('article');
+    art.className = 'prod';
+    var h = document.createElement('h3'); h.textContent = p.nombre;
+    var d = document.createElement('p'); d.textContent = p.desc;
+    var a = document.createElement('a'); a.href = '#pedido'; a.textContent = 'Encargar';
+    a.addEventListener('click', function(){
+      var sel = $('productoInteres');
+      for (var i = 0; i < sel.options.length; i++) {
+        if (sel.options[i].value === p.nombre) { sel.selectedIndex = i; break; }
+      }
+    });
+    art.appendChild(h); art.appendChild(d); art.appendChild(a);
+    g.appendChild(art);
+  });
+
+  // Reseñas
+  var r = $('listaResenas');
+  CONFIG.resenasReales.forEach(function(x){
+    var f = document.createElement('figure');
+    f.className = 'resena';
+    var e = document.createElement('div'); e.className = 'est'; e.textContent = x.estrellas;
+    var p = document.createElement('p'); p.textContent = '\u201C' + x.texto + '\u201D';
+    var au = document.createElement('div'); au.className = 'autor'; au.textContent = x.autor;
+    f.appendChild(e); f.appendChild(p); f.appendChild(au);
+    r.appendChild(f);
+  });
+
+  // Estado abierto/cerrado (hora de Buenos Aires, sábados de apertura a cierre)
+  function actualizarEstado(){
+    var dia, hora, min;
+    try {
+      var partes = new Intl.DateTimeFormat('en-US', {
+        timeZone: 'America/Argentina/Buenos_Aires',
+        weekday: 'short', hour: 'numeric', minute: 'numeric', hour12: false
+      }).formatToParts(new Date());
+      partes.forEach(function(p){
+        if (p.type === 'weekday') dia = p.value;
+        if (p.type === 'hour') hora = parseInt(p.value, 10) % 24;
+        if (p.type === 'minute') min = parseInt(p.value, 10);
+      });
+    } catch (e) {
+      var n = new Date();
+      dia = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][n.getDay()];
+      hora = n.getHours(); min = n.getMinutes();
+    }
+    var abierto = (dia === 'Sat' && hora >= CONFIG.horarios.apertura && hora < CONFIG.horarios.cierre);
+    var el = $('estado');
+    el.classList.remove('abierto','cerrado');
+    el.classList.add(abierto ? 'abierto' : 'cerrado');
+    $('estadoTxt').textContent = abierto
+      ? 'Abierto ahora · cierra a las ' + CONFIG.horarios.cierre + ':00'
+      : 'Cerrado · abrimos sábados de ' + CONFIG.horarios.apertura + ' a ' + CONFIG.horarios.cierre + ' hs';
+  }
+  actualizarEstado();
+  setInterval(actualizarEstado, 60000);
+})();
+</script>
+
+<script>
+  function enviarWhatsApp() {
+    const nombre = document.getElementById('nombreCliente').value || 'Cliente';
+    const producto = document.getElementById('productoInteres').value;
+    const mensaje = `Hola! Soy ${nombre}. Me interesa consultar por: ${producto}.`;
+    const url = `https://api.whatsapp.com/send?phone=${CONFIG.whatsapp}&text=` + encodeURIComponent(mensaje);
+    window.open(url, '_blank');
+  }
+</script>
+</body>
+</html>
